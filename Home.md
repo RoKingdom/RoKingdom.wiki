@@ -2,19 +2,21 @@
 
 RoKingdom is a Minecraft server with games like bedwars and Build RoKingdom. The RoKingdom Wiki is to help you with any issue
 
-<h3>Links</h3>
-  
->[RoKingdom](https://www.rokingdom.com) 
-  
->[RoRoGoGo](https://www.rorogogo.com)
-  
->[Cobalt Core](https://www.cobaltcore.org)
+### Highlights
+> [How to Join](https://github.com/RoKingdom/RoKingdom/wiki/How-to-Join)
 
 
-<h5>Owned and managed by Ronan Gupta</h5>
 
->[TikTok](https://tiktok.com/@roronan729) 
-  
->[YouTube](https://youtube.com/@ronangupta)
+
+
+
+
+
+
+
+
+
+
+
 
 Anything we didn't cover? Email: help@rokingdom.com or create an issue.
