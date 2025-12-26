@@ -1,8 +1,5 @@
 ![RoKingdom Logo](https://github.com/RoRonan729/RoKingdom/blob/main/RoKingdom%20Photos/Main%20Logo.png?raw=true)
 
-> [!WARNING]
-> All images property of RoKingdom Studios and can not be used for harmfull purposes!
-
 <h2>How to Join</h2>
 IP/Server Adress: play.rokingdom.com<br/>
 Bedrock port: 10594
