@@ -4,19 +4,3 @@ RoKingdom is a Minecraft server with games like bedwars and Build RoKingdom. The
 
 ### Highlights
 > [How to Join](https://github.com/RoKingdom/RoKingdom/wiki/How-to-Join)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Anything we didn't cover? Email: help@rokingdom.com or create an issue.
