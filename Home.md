@@ -1,14 +1,6 @@
 ![RoKingdom Logo](https://github.com/RoRonan729/RoKingdom/blob/main/RoKingdom%20Photos/Main%20Logo.png?raw=true)
 
-<h2>How to Join</h2>
-IP/Server Adress: play.rokingdom.com<br/>
-Bedrock port: 10594
-
-> [!IMPORTANT]
-> Bedrock is more unstable and unreliable the Java! We try our hardest to make you experiece as well as it can be but we do have many issues with Bedrock.
-
-<h2>How to use images</h2>
-These photos are for marketing, display, and usage only following out guidlines. Bad usages of our logo will be asked to be removed. You must make our logo look good which means not using our images in a rude way. It also means that the logo must not be cropped. Please use basic knoledge
+RoKingdom is a Minecraft server with games like bedwars and Build RoKingdom. The RoKingdom Wiki is to help you with any issue
 
 <h3>Links</h3>
   
@@ -25,4 +17,4 @@ These photos are for marketing, display, and usage only following out guidlines.
   
 >[YouTube](https://youtube.com/@ronangupta)
 
-Quesions? Email: help@rokingdom.com or create an issue.
+Anything we didn't cover? Email: help@rokingdom.com or create an issue.
