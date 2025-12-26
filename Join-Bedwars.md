@@ -1,4 +1,4 @@
-# Join Bedwars
+# How to Join Bedwars
 
 to join bedwars you must use one of 3 methods.
 * /menu
