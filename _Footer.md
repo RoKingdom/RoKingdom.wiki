@@ -1,4 +1,4 @@
-Anything we didn't cover? Email: help@rokingdom.com or create an issue.
+Anything we didn't cover? Email: help@rokingdom.com or create an issue on our [Github](https://github.com/RoKingdom/RoKingdom/issues)
 
 ### Links
 >[RoKingdom](https://www.rokingdom.com) 
